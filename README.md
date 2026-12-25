@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi everyone, I'm GreenCloud85
 
-<!--
-**GreenCloud85/GreenCloud85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · Python & FastAPI
 
-Here are some ideas to get you started:
+### Curious about
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- open source
+- web performance
+- web performance
+
+### Spoken languages
+
+- Learning Swedish
+
+### Things I build with
+
+- `Python & Django`
+- `Swift`
+- `Zig`
+- `Scala`
+- `Rust`
+- `SQL`
+- `Python & pandas`
+
+### Off-screen
+
+- Enjoys sketching
+- Usually outside when the weather cooperates
+
+### Who am I
+
+- 🌱 Learning Italian and Mandarin
+- 🎯 Interested in open source and web performance
+
+---
+
+_First, solve the problem. Then, write the code. — John Johnson_
